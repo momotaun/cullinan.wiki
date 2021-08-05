@@ -4,4 +4,6 @@
 
 **[Moeketsi Motaung](https://github.com/momotaun)**
 
-> _Fullstack Developer_
+Fullstack Developer 
+
+> _Python_ > _Java_ > _C#_
