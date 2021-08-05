@@ -4,4 +4,4 @@
 
 **[Moeketsi Motaung](https://github.com/momotaun)**
 
-> _Full stack Developer_
+> _Fullstack Developer_
