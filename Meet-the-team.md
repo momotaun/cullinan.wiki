@@ -6,4 +6,4 @@
 
 > Fullstack Developer
 
-`_Python_` | `_Java_` | `_C#_` | `Angular 2+` | `ReactJS`
+_`Python`_ | _`Java`_ | _`C#`_ | _`Angular 2+`_ | _`ReactJS`_
