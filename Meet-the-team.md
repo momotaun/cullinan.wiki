@@ -4,6 +4,6 @@
 
 **[Moeketsi Motaung](https://github.com/momotaun)**
 
-Fullstack Developer 
+> Fullstack Developer
 
-> _Python_ > _Java_ > _C#_
+`_Python_` | `_Java_` | `_C#_` | `Angular 2+` | `ReactJS`
